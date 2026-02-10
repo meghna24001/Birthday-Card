@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mom ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts"></div>
+  <div class="confetti-container"></div>
+  <div class="container" id="namePage">
+    <div class="card" id="nameCard">
+      <div id="inputSection">
+        <h2>Enter your name to continue 💖</h2>
+        <input type="text" id="nameInput" placeholder="Type your name here" />
+        <br /><br />
+        <button onclick="checkName()">Continue</button>
+        <p id="error" style="color:red; display:none;">Wrong name ❤️</p>
+      </div>
+
+      <div id="welcomeSection" style="display:none;">
+        <h2>Welcome, Kakali.</h2>
+        <p class="love">Are you ready for the Surprise? 😮</p>
+      </div>
+
+      <div id="countdownSection" style="display:none;">
+        <p class="love">Your surprise is getting ready...</p>
+        <h1 id="countNumber">3</h1>
+      </div>
+    </div>
+  </div>
+
+  <div class="container hidden" id="cover">
+    <div class="card">
+      <h1>💖</h1>
+      <p id="tapText" class="tap">Tap to Open</p>
+    </div>
+  </div>
+
+  <div class="container hidden" id="card">
+    <div class="card open">
+      <h2 id="title"></h2>
+      <p id="line1"></p>
+      <p id="line2"></p>
+      <p class="love" id="line3"></p>
+      <span id="from"></span>
+      <p id="finalMessage" style="display:none; font-weight:bold; color:#e75480; margin-top:15px;">
+  Thank you for being our home. ❤️</p>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
